@@ -1,0 +1,87 @@
+:root {--size-nav:16.2px;--size-heading:23.4px;--size-intro:15.3px;--size-cardTitle:16.5px;--size-cardBody:13.5px;--size-meta:12.6px;--size-body:13.5px;--size-entryTitle:16.2px;--size-articleTitle:39.6px;--size-articleBody:16.2px;}
+.layout {max-width:1100px;padding:0 40px 80px;}
+.intro-row {grid-template-columns:220px minmax(0,1fr);gap:52px;margin-bottom:36px;}
+.intro-row #about p {font-size:var(--section-body,var(--size-intro));line-height:1.8;}
+.writing-grid {columns:3;column-gap:20px;}
+.writing-card {break-inside:avoid;margin:0 0 18px;display:block;}
+.writing-card a {display:block;height:auto;}
+.writing-card .writing-cover {aspect-ratio:16/9;}
+.writing-card:nth-child(2) .writing-cover {aspect-ratio:5/4;}
+.writing-card:nth-child(3) .writing-cover {aspect-ratio:4/3;}
+.writing-card:nth-child(4) .writing-cover {aspect-ratio:16/9;}
+.writing-card:nth-child(5) .writing-cover {aspect-ratio:16/9;}
+.writing-card h3 {font-size:var(--section-entry,var(--size-cardTitle));line-height:1.38;margin:5px 0 7px;}
+.writing-card p {font-size:var(--section-body,var(--size-cardBody));line-height:1.6;margin-bottom:10px;}
+.writing-card-copy {padding:14px 16px;display:block;}
+.writing-kind,.writing-date {font-size:var(--size-meta);line-height:1.4;}
+.date {font-size:var(--size-meta);}
+.section-head h2 {font-size:var(--section-heading,var(--size-heading));line-height:1.45;}
+.entry h3,#education .entry h3,#experience .entry h3 {font-size:var(--section-entry,var(--size-entryTitle));}
+.entry p,.activity-copy p,main section>ul {font-size:var(--section-body,var(--size-body));line-height:1.8;}
+.activity-row {grid-template-columns:250px minmax(0,1fr);}
+nav {max-width:1320px;padding-inline:24px;height:80px;}
+.nav-left {flex:0 0 auto;}
+.nav-items {height:46px;flex:0 1 auto;}
+.nav-items a {height:46px;font-size:var(--size-nav);padding-inline:12px;}
+.nav-pill {height:46px;margin-top:-23px;background:var(--accent-strong);box-shadow:0 3px 9px #344f7833;}
+.nav-items a.active {color:#fff;}
+.nav-items a.active:hover {color:#fff;}
+section {scroll-margin-top:104px;}
+.reading h1 {font-size:var(--size-articleTitle);}
+.reading-body {font-size:var(--size-articleBody);}
+@media(max-width:960px){.writing-grid{columns:2;}}
+@media(max-width:720px){.layout{padding-inline:22px;}.intro-row{grid-template-columns:1fr;gap:28px;}.writing-grid{columns:1;}.activity-row{grid-template-columns:1fr;}nav{padding-inline:12px;}.nav-items a{padding-inline:10px;}.reading h1{font-size:min(var(--size-articleTitle),32px);}}
+@media(prefers-reduced-motion:reduce){.nav-pill{transition:none;}}
+
+/* Selected palette: almost-white blue background with white cards. */
+html:not([data-theme=dark]) {--bg:#f8faff;--panel:#ffffff;--body:#394553;--ink:#172b45;--muted:#65758b;--accent:#54729e;--accent-strong:#344f78;}
+html:not([data-theme=dark]) .writing-card {background:#ffffff;}
+html:not([data-theme=dark]) .writing-card:nth-child(even) {background:#ffffff;}
+html:not([data-theme=dark]) .writing-card .writing-cover {background:#cad8ea;}
+html:not([data-theme=dark]) .writing-card:nth-child(even) .writing-cover {background:#b8cbe2;}
+
+/* Selected composition: rounded glass navigation, square white cards. */
+html:not([data-theme=dark]) body {background:linear-gradient(135deg,#f8fbff 0%,#fafaff 55%,#fdfbff 100%);background-attachment:fixed;}
+html:not([data-theme=dark]) header {background:#ffffffb3;backdrop-filter:blur(22px) saturate(130%);}
+html:not([data-theme=dark]) .nav-pill {background:linear-gradient(135deg,#e7effad9,#eeeaf9cf);box-shadow:inset 0 1px 0 #fff,0 3px 10px #465d8512;border:1px solid #ffffffd9;}
+html:not([data-theme=dark]) .nav-items a.active,html:not([data-theme=dark]) .nav-items a.active:hover {color:#344f78;}
+.nav-items a,.nav-pill {border-radius:999px;}
+.writing-card {border-radius:0;}
+html:not([data-theme=dark]) .writing-card {background:#fff;box-shadow:0 8px 25px #485c8810,inset 0 1px 0 #fff;border-color:#e2e7f0;}
+html:not([data-theme=dark]) .writing-card:nth-child(n) .writing-cover {background:#fff;}
+.activity-photo,.portrait {border-radius:10px;}
+
+/* Compact profile, aligned with the introduction. */
+.intro-row {align-items:start;}
+.sidebar-inner {align-items:flex-start;text-align:left;gap:14px;}
+.contacts {align-items:flex-start;gap:12px;margin:0;padding:0;}
+.socials {justify-content:flex-start;margin:0;}
+.social {padding:0;border:0;background:transparent;font-size:13px;gap:8px;}
+.contacts svg,.social svg {width:15px;height:15px;}
+.social svg {color:#c95666;}
+.portrait-wrap {margin-bottom:6px;}
+
+.contacts .location-social{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:max-content;max-width:280px;}
+.location-social .social{margin-left:7px;font-size:12px;gap:4px;white-space:nowrap;}
+
+.rednote-icon{display:inline-flex;align-items:center;justify-content:center;width:29px;height:18px;border-radius:5px;background:#ff2442;color:#fff;font:700 8px/1 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:-.4px;flex-shrink:0;}
+
+/* Profile label refinements. */
+.sidebar-inner h1{width:220px;text-align:center;}
+.contacts{font-size:14px;}
+.location-social .social{font-size:13px;}
+.rednote-icon{width:22px;height:22px;border-radius:0;font-size:7px;letter-spacing:-.6px;}
+
+/* Center profile contact rows beneath the portrait. */
+.sidebar-inner > .sidebar-reveal{width:220px;}
+.contacts{align-items:center;}
+.contacts .location-social{width:100%;max-width:220px;justify-content:center;}
+.location-social .social{margin-left:7px;}
+.rednote-icon{width:24px;height:24px;border-radius:7px;font-size:7px;letter-spacing:-.4px;}
+
+/* Homepage palette: navy hierarchy and softer blue contact details. */
+html:not([data-theme=dark]) .home-page{--ink:#172b45;--body:#394553;--muted:#65758b;--accent:#54729e;--accent-strong:#344f78;}
+html:not([data-theme=dark]) .home-page .contacts,
+html:not([data-theme=dark]) .home-page .contacts a,
+html:not([data-theme=dark]) .home-page .contacts svg{color:#657b99;}
+html:not([data-theme=dark]) .home-page .writing-card h3{color:#172b45;}
