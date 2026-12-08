@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "fonts": {
+    "nav": 15.2,
+    "heading": 23.4,
+    "intro": 14.3,
+    "cardTitle": 16.5,
+    "cardBody": 13.5,
+    "meta": 12.6,
+    "body": 13.5,
+    "entryTitle": 16.2,
+    "articleTitle": 39.6,
+    "articleBody": 16.2
+  },
+  "sections": {},
+  "texts": {
+    "/": {
+      "text-165-0": "我热爱摇滚乐与民谣，喜欢 Oasis、Scorpions、X JAPAN、Guns N’ Roses、Vaundy、King Gnu 和 anpu。"
+    }
+  }
+}
